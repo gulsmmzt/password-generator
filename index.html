@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Password Generator</h1>
+        <p>Güvenli ve rastgele şifreni oluştur!</p>
+
+        <div class="password-box">
+            <input type="text" id="password" readonly
+                placeholder="Şifren burada görünecek">
+            <button id="copyBtn">Kopyala</button>
+        </div>
+
+        <label>Şifre Uzunluğu: <span id="lengthValue">12</span></label>
+        <input type="range" id="length" min="4" max="32" value="12">
+
+        <div class="options">
+            <label><input type="checkbox" id="uppercase" checked> Büyük Harf</label>
+            <label><input type="checkbox" id="lowercase" checked> Küçük Harf</label>
+            <label><input type="checkbox" id="numbers" checked> Rakamlar</label>
+            <label><input type="checkbox" id="symbols"> Semboller</label>
+        </div>
+
+        <button id="generateBtn">Şifre Oluştur</button>
+
+        <p id="strength"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
